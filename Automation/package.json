@@ -1,0 +1,33 @@
+{
+  "name": "webmind-playwright-automation",
+  "version": "1.0.0",
+  "description": "Playwright JavaScript Test Automation Framework for WebMind AI Application",
+  "main": "playwright.config.js",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node utils/patchPlaywright.js",
+    "test": "playwright.cmd test",
+    "test:headed": "playwright.cmd test --headed",
+    "test:debug": "playwright.cmd test --debug",
+    "test:report": "playwright.cmd show-report reports",
+    "test:login": "playwright.cmd test tests/login.spec.js",
+    "test:crud": "playwright.cmd test tests/crud.spec.js",
+    "test:aichat": "playwright.cmd test tests/aiChat.spec.js",
+    "test:logout": "playwright.cmd test tests/logout.spec.js"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "sdet",
+    "testing",
+    "javascript",
+    "e2e",
+    "webmind"
+  ],
+  "author": "Senior SDET",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "dotenv": "^16.4.7"
+  }
+}

@@ -1,0 +1,34 @@
+# Python virtual environment
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.pytest_cache/
+.pytest_cache/
+
+# Node / JS
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Playwright artifacts
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Environment files with sensitive credentials (keep templates/.example if needed)
+# Keep track of example files, ignore actual secret keys
+# .env
+
+# Screenshots and failure captures
+*.png
+*.webm
+
+# Environment files
+.env
+**/.env
